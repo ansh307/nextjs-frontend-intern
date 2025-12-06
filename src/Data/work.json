@@ -1,0 +1,80 @@
+[
+    {
+    "title": "Designing Dashboards",
+    "year": 2020,
+    "category": "Dashboard",
+    "description": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+    "images": "url_of_first_image", 
+      
+    "headings": [
+        {
+          "heading1": "Heading 1",
+          "heading2": "Heading 2",
+          "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+          "image": [
+            "url_of_second_image",
+            "url_of_third_image"
+          ]  
+        }
+      ]
+    },
+
+    {
+        "title": "Vibrant Portraits of 2020",
+        "year": 2018,
+        "category": "Illustration",
+        "description": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+        "images": "url_of_vibrant_portraits_image",
+
+        "headings": [
+            {
+              "heading1": "Heading 1",
+              "heading2": "Heading 2",
+              "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+              "image": [
+                "url_of_second_image",
+                "url_of_third_image"
+              ]  
+            }
+          ]
+      },
+
+      {
+        "title": "36 Days of Malayalam type",
+        "year": 2018,
+        "category": "Typography",
+        "description": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+        "images": "url_of_malayalam_type_image",
+
+        "headings": [
+            {
+              "heading1": "Heading 1",
+              "heading2": "Heading 2",
+              "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+              "image": [
+                "url_of_second_image",
+                "url_of_third_image"
+              ]  
+            }
+          ]
+      },
+
+      {
+        "title": "Components",
+        "year": 2018,
+        "category": "Components, Design",
+        "description": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+        "images": "url_of_components_image",
+        "headings": [
+            {
+              "heading1": "Heading 1",
+              "heading2": "Heading 2",
+              "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+              "image": [
+                "url_of_second_image",
+                "url_of_third_image"
+              ]  
+            }
+          ]
+      }
+]
